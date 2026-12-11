@@ -30,6 +30,7 @@ links: ## Check relative links between Markdown files (offline)
 slides: ## Export the Marp deck to PDF (Speaker Deck) and PPTX
 	npx -y @marp-team/marp-cli $(DECK) --pdf --allow-local-files -o $(DECK_OUT).pdf
 	npx -y @marp-team/marp-cli $(DECK) --pptx --allow-local-files -o $(DECK_OUT)-marp.pptx
+	uv run -q --with python-pptx --with pillow docs/presentations/build_pptx.py
 
 # Java 25 for the examples; on macOS pick it via java_home, elsewhere keep the current JAVA_HOME
 JAVA25 ?= $(shell /usr/libexec/java_home -v 25 2>/dev/null)

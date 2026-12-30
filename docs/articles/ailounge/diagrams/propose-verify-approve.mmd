@@ -1,0 +1,10 @@
+flowchart LR
+  F["Tools:<br/>facts"] --> A["AI:<br/>proposal"] --> V{"Deterministic check<br/>against the truth"}
+  V -->|match| H{"A named person<br/>approves"}
+  H -->|yes| S["Ship"]
+  V -->|mismatch| A
+  H -->|rejected| A
+  classDef hot fill:#ff7a4d,stroke:#c2451a,color:#1a1a1a
+  classDef cool fill:#dbeafe,stroke:#3b82f6,color:#1a1a1a
+  class V,H hot
+  class F,A,S cool

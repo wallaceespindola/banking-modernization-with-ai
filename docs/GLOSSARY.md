@@ -63,6 +63,7 @@ COBOL reserved words (COMPUTE, ROUNDED, REDEFINES...), copybook field names (ACC
 | **SaaS** | Software as a Service. | Cloud |
 | **SE** | Java Standard Edition. | Java |
 | **SME** | Subject Matter Expert (domain expert reviewing extracted rules). | Governance |
+| **SQL** | Structured Query Language. | Data |
 | **SVG** | Scalable Vector Graphics. | Format |
 | **SWIFT** | Society for Worldwide Interbank Financial Telecommunication: interbank messaging network. | Banking |
 | **TL;DR** | Too Long; Didn't Read: summary. | General |

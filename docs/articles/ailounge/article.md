@@ -5,7 +5,8 @@ Title: One cent off: why AI can propose but shouldn't approve
 Spaces (max 4): AI Engineering, Testing and Evals, AI Safety & Alignment
 Tags: AI evaluation, Human in the loop, Banking
 Cover: banner.jpg (first image, 1600x900); second image: diagrams/propose-verify-approve.png
-Status: draft, not posted
+Live: https://ai.lounge.ai/p/one-cent-off-why-ai-can-propose-but-shouldn-t-approve-dec-30-2026
+Published: 2026-12-30
 -->
 
 # One cent off: why AI can propose but shouldn't approve
